@@ -7,7 +7,7 @@ del padre, la madre, o cualquiera, basandose en que en que los dioses tenian esa
 Socrates decide ignorar esa respuesta y le vuelve a preguntar, le pide que de una respuesta mas general.
 
 Eutifron responde que es piadoso lo que le agrada a los dioses y lo que no les agrada es impio.
-Socrates le pregunta "pero no estan siempre enfrentandose siempre por algun tema distinto los dioses? Entonces lo que
+Socrates le pregunta "pero no estan los dioses enfrentandose siempre por algun tema distinto? Entonces lo que
 le cae bien a un dios puede caerle mal a otro. Las mismas cosas podrian ser piadosas e impiadosas".
 Asi que esta claro que Eutifron habia errado, por lo que vuelve atras y se corrige:
 > "Piadoso es lo que le gusta a todos los dioses y lo que le es odioso a todos es impio.
