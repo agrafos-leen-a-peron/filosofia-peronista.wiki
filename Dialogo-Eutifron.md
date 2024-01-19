@@ -11,7 +11,7 @@ Socrates le pregunta "pero no estan siempre enfrentandose siempre por algun tema
 le cae bien a un dios puede caerle mal a otro. Las mismas cosas podrian ser piadosas e impiadosas".
 Asi que esta claro que Eutifron habia errado, por lo que vuelve atras y se corrige:
 > "Piadoso es lo que le gusta a todos los dioses y lo que le es odioso a todos es impio.
-> Lo que le agrada a unos y le es odioso a otros son piadosas y no son, no son ni una cosa ni la otra".
+> Lo que le agrada a unos y le es odioso a otros no es ni una cosa ni la otra".
 
 Socrates le corrije un poco: no es que algo es pio porque le agrade a los dioses, sino que le agrada a los dioses
 porque es pio. Por eso no se puede definir a lo piadoso como aquello que agrada a los dioses, puede que por casualidad le guste
