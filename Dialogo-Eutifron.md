@@ -19,8 +19,11 @@ Socrates le corrije un poco:
 > no es que algo es pio porque le agrade a los dioses, sino que le agrada a los dioses porque es pio. 
 > Por eso no se puede definir a lo piadoso como aquello que agrada a los dioses, puede que por casualidad le guste a los dioses, pero que le guste a los dioses no es su esencia.
 
-Socrates ayuda a Eutifron diciendole que todo lo pio es justo, pero no se puede decir que todo lo que es justo es pio.
-Pareciera que la piedad es una parte de la nocion de justicia, pero cual parte?
+Socrates ayuda a Eutifron diciendole que 
+
+> todo lo pio es justo, pero no se puede decir que todo lo que es justo es pio.
+> Pareciera que la piedad es una parte de la nocion de justicia, pero cual parte?
+
 Eutifron le dice que la piedad es una forma de justicia que se ocupa de las obligaciones y responsabilidades
 humanas hacia los dioses. El resto de la justicia se refiere a las obligaciones y responsabilidades de los humanos
 hacia otros seres humanos.
@@ -28,8 +31,10 @@ hacia otros seres humanos.
 Socrates se queda confundido ante el concepto de "cuidado". Cuando un esclavo prodiga cuidados a su amo, o un
 caballero a su caballo, es para beneficiar al que lo recibe. Entonces que beneficios obtienen los dioses de
 la piedad de los hombres? Se vuelven mejores? Les permite producir alguna cosa?
-Eutifron vuelve a una de sus definiciones anteriores: la piedad consiste en decir y hacer lo que es agradable
-a los dioses, orando y haciendo sacrificios.
+
+Eutifron vuelve a una de sus definiciones anteriores: 
+
+> la piedad consiste en decir y hacer lo que es agradable a los dioses, orando y haciendo sacrificios.
 
 Pero Socrates ya le habia demostrado que eso era falso y estima que es mejor retomar desde el principio.
 Temiendo quedar de nuevo como un nabo, Eutifron se excusa y se despide, dejando el dialogo inconcluso.
