@@ -1,6 +1,7 @@
 Este dialogo es una obra de Platon y lleva como titulo "Eutifron o Sobre la piedad". Aqui  Platon enfrenta a Eutifron con Socrates y busca definir la naturaleza de la Piedad.
 
-Socrates le pregunta a Eutifron "Que es la piedad? Que es ser piadoso?".
+Socrates le pregunta a Eutifron 
+> "Que es la piedad? Que es ser piadoso?".
 
 Eutifron dice que es delatar a todo aquel que comete delito, aunque se trate
 del padre, la madre, o cualquiera, basandose en que en que los dioses tenian esa misma conducta.
