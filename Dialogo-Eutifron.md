@@ -14,9 +14,10 @@ Asi que esta claro que Eutifron habia errado, por lo que vuelve atras y se corri
 > "Piadoso es lo que le gusta a todos los dioses y lo que le es odioso a todos es impio.
 > Lo que le agrada a unos y le es odioso a otros no es ni una cosa ni la otra".
 
-Socrates le corrije un poco: no es que algo es pio porque le agrade a los dioses, sino que le agrada a los dioses
-porque es pio. Por eso no se puede definir a lo piadoso como aquello que agrada a los dioses, puede que por casualidad le guste
-a los dioses, pero que le guste a los dioses no es su esencia.
+Socrates le corrije un poco: 
+
+> no es que algo es pio porque le agrade a los dioses, sino que le agrada a los dioses porque es pio. 
+> Por eso no se puede definir a lo piadoso como aquello que agrada a los dioses, puede que por casualidad le guste a los dioses, pero que le guste a los dioses no es su esencia.
 Socrates ayuda a Eutifron diciendole que todo lo pio es justo, pero no se puede decir que todo lo que es justo es pio.
 Pareciera que la piedad es una parte de la nocion de justicia, pero cual parte?
 Eutifron le dice que la piedad es una forma de justicia que se ocupa de las obligaciones y responsabilidades
